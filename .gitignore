@@ -13,7 +13,8 @@ __pycache__/
 
 # Logs
 *.log
-
+# CSV files
+*.csv
 # IDE
 .vscode/
 .idea/
@@ -24,3 +25,4 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+sorting.py
